@@ -1,0 +1,6 @@
+# OS & editor noise
+.vscode/
+*.log
+*.tmp
+*.DS_Store
+Thumbs.db
